@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://musesaddam.github.io/study-session-times/sitemap.xml
